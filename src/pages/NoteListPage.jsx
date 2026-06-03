@@ -1,4 +1,6 @@
+import { Link } from "react-router";
 import NoteList from "../components/NoteList";
+import CreateNotePage from "./CreateNotePage";
 
 export default function NoteListPage() {
   return (
@@ -19,7 +21,12 @@ export default function NoteListPage() {
           <h1>Notes</h1>
           <p>Search, create, update, and delete notes.</p>
         </div>
-        <div>CreateNote</div>
+        <Link
+          className="items-center border rounded-lg px-4 py-2.5"
+          to={`/notes/new`}
+        >
+          + Create Note
+        </Link>
       </div>
       <div>
         <NoteList />
